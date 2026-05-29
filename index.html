@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>受験のその先｜AI時代の家庭教師</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Yu Gothic",sans-serif;scroll-behavior:smooth}
+body{background:#fff;color:#222;line-height:1.8;overflow-x:hidden}
+.container{width:90%;max-width:1100px;margin:auto}
+section{padding:100px 0}
+h2{text-align:center;font-size:2.2rem;margin-bottom:50px;color:#0b4ea2}
+.fade{opacity:0;transform:translateY(40px);transition:1s}
+.fade.show{opacity:1;transform:translateY(0)}
+.hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#ffffff 0%,#eef6ff 50%,#dcecff 100%);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:600px;height:600px;background:rgba(11,102,255,.08);border-radius:50%;top:-200px;right:-150px}
+.hero::after{content:"";position:absolute;width:400px;height:400px;background:rgba(11,102,255,.05);border-radius:50%;bottom:-150px;left:-100px}
+.hero-content{position:relative;z-index:2}
+.hero h1{font-size:4rem;color:#0b4ea2;margin-bottom:20px}
+.hero p{font-size:1.3rem;max-width:700px;margin:auto}
+.btn{display:inline-block;margin-top:35px;padding:18px 40px;background:#0b66ff;color:#fff;text-decoration:none;border-radius:999px;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+.card{background:#fff;padding:30px;border-radius:20px;box-shadow:0 5px 25px rgba(0,0,0,.08)}
+.card h3{color:#0b4ea2;margin-bottom:10px}
+.bg{background:#f7fbff}
+.support{background:#fff;padding:25px;border-left:5px solid #0b66ff;margin-bottom:20px;border-radius:12px}
+.summer{background:linear-gradient(135deg,#0b66ff,#0b4ea2);color:white;text-align:center}
+.summer h2{color:white}
+.line-fixed{position:fixed;right:20px;bottom:20px;background:#06C755;color:white;padding:15px 22px;border-radius:999px;text-decoration:none;font-weight:bold}
+footer{background:#0b4ea2;color:white;text-align:center;padding:30px}
+</style>
+</head>
+<body>
+<section class="hero"><div class="hero-content">
+<h1>受験のその先へ。</h1>
+<p>AI時代を生き抜くために必要なのは、知識だけではありません。中学生・高校生を対象に学習指導から進路相談までサポートします。</p>
+<a href="https://lin.ee/vd69EyV" class="btn">無料体験を申し込む</a>
+</div></section>
+
+<section class="fade"><div class="container"><h2>活動理念</h2>
+<div class="cards">
+<div class="card"><h3>自ら学ぶ力</h3><p>自分で考えられる力を育てます。</p></div>
+<div class="card"><h3>AIを使いこなす力</h3><p>AIを活用できる人を育てます。</p></div>
+<div class="card"><h3>未来への羅針盤</h3><p>受験だけで終わらない学びを。</p></div>
+</div></div></section>
+
+<section class="bg fade"><div class="container"><h2>AI時代の教育への問題意識</h2>
+<p style="max-width:850px;margin:auto;text-align:center;">単純な知識暗記の価値は変化しています。これから求められるのは問いを立てる力、考える力、学び続ける力です。</p>
+</div></section>
+
+<section class="fade"><div class="container"><h2>サポート内容</h2>
+<div class="support">学習計画の作成・習慣化サポート</div>
+<div class="support">英語・国語・社会を中心とした学習指導</div>
+<div class="support">定期テスト対策・受験対策</div>
+<div class="support">進路相談・学習相談</div>
+<div class="support">生成AIの活用指導</div>
+</div></section>
+
+<section class="summer fade"><div class="container">
+<h2>無料夏期体験受付中</h2>
+<p>勉強方法や進路の悩みだけでも大歓迎です。</p>
+<a href="https://lin.ee/vd69EyV" class="btn">LINEで無料相談する</a>
+</div></section>
+
+<footer>受験のその先｜AI時代の家庭教師</footer>
+<a href="https://lin.ee/vd69EyV" class="line-fixed">LINE相談</a>
+
+<script>
+const fades=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+fades.forEach(el=>{
+if(el.getBoundingClientRect().top<window.innerHeight-100){el.classList.add('show');}
+});
+});
+</script>
+</body>
+</html>
